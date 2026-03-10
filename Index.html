@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>mObywatel</title>
+  <style>
+    body { margin:0; padding:0; background:#000; height:100vh; overflow:hidden; font-family:'Segoe UI',Arial,sans-serif; color:#fff; }
+    .phone { position:relative; width:100%; max-width:380px; height:100%; margin:auto; background:linear-gradient(135deg, #0f172a, #1e293b); border-radius:0; overflow:hidden; }
+    .notch { position:absolute; top:0; left:50%; transform:translateX(-50%); width:140px; height:35px; background:#000; border-bottom-left-radius:20px; border-bottom-right-radius:20px; z-index:10; }
+    .status { position:absolute; top:8px; left:0; right:0; display:flex; justify-content:space-between; padding:0 20px; font-size:12px; z-index:5; }
+    .content { padding:60px 20px 40px; text-align:center; }
+    .header { font-size:28px; font-weight:600; margin-bottom:10px; }
+    .sub { font-size:16px; opacity:0.8; margin-bottom:30px; }
+    .photo { width:140px; height:170px; background:#333 url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=400') center/cover; margin:0 auto 20px; border-radius:16px; border:4px solid #fff; box-shadow:0 4px 20px rgba(0,0,0,0.6); }
+    .name { font-size:32px; font-weight:bold; margin:10px 0; }
+    .pesel { font-size:18px; opacity:0.9; margin:5px 0 30px; }
+    .card { background:rgba(255,255,255,0.95); color:#000; padding:20px; border-radius:16px; margin:0 10px; box-shadow:0 10px 30px rgba(0,0,0,0.5); position:relative; overflow:hidden; }
+    .flag { position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(to right, #dc143c 33%, #fff 33%, #fff 66%, #1e90ff 66%); opacity:0.15; animation:wave 8s infinite linear; }
+    @keyframes wave { 0% { transform:translateX(0); } 100% { transform:translateX(-100%); } }
+    .holo { position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(45deg, transparent, rgba(255,255,255,0.4), transparent); animation:shine 6s infinite; }
+    @keyframes shine { 0% { transform:translateX(-100%); } 50% { transform:translateX(100%); } 100% { transform:translateX(100%); } }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="status">
+      <span>19:01</span>
+      <span>Wi-Fi • 82%</span>
+    </div>
+    <div class="content">
+      <div class="header">mObywatel</div>
+      <div class="sub">Twój cyfrowy dowód</div>
+      
+      <div class="photo"></div>
+      
+      <div class="name">Jan Kowalski</div>
+      <div class="pesel">PESEL: 01234567890</div>
+      
+      <div class="card">
+        <div class="flag"></div>
+        <div class="holo"></div>
+        DOWÓD OSOBISTY<br>
+        <small style="font-size:14px; color:#444;">ważny do 15.03.2035</small>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
